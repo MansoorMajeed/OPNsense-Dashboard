@@ -16,18 +16,9 @@
 - Firewall Statistics - Blocked Ports, Protocols, Events, Blocked IP Locations, and Top Blocked IP
 # Changelog
 
+Updated for later versions of Docker, ElasticSearch, Grafana, Greylog, InfluxDB, OPNsense, and Telegraf. New Maxmind download instructions and php file.
 
-Converted InfluxQL queries to Flux.
-
-Converted pfSense functions to OPNsense.
-
-Added Firewall panels.
-
-Added subnet info to Interface Summary panels
-
-Added Suricata dashboard, see instructions [here](./configure.md#configuration-for-the-suricata-dashboard-optional)
-
-Added RFC5424 support thanks to [subract](https://github.com/IRQ10/Graylog-OPNsense_Extractors/pull/11)
+Thanks to @bsmithio, @MansoorMajeed, u/d4rkw1n9
 
 ![Main Dashboard](Grafana-OPNsense.png)
 
@@ -35,9 +26,11 @@ Added RFC5424 support thanks to [subract](https://github.com/IRQ10/Graylog-OPNse
 
 # Running on
 
-    Grafana 9.2.10
-    InfluxDB 2.6.1
-    Graylog 5.0.2
+    Grafana 12.2.0
+    EleasticSearch 7.17.22
+    InfluxDB 2.7.12
+    Graylog 6.3.1
+    Mongo 6.0
 
 
 # Configuration
